@@ -1,10 +1,11 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.3.0/Inventory.Setup.exe",
-  "sha256": "739c3c2c3def4af91ebdd2e93baa472f020d28f1c2e5d05fcd205ad17dee0e70",
-  "size": 80601917,
+  "version": "1.4.0",
+  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.4.0/Inventory.Setup.exe",
+  "sha256": "c59f11335e646035f9bf23251373bfcf9c22f45eedf533f48fe30fedc8320827",
+  "size": 80557942,
   "notes": [
-    "New Downloads sheet: Windows, Android and the collector in one place.",
-    "Select mode starts from the Select button."
+    "Downloads now live in the menu, with the collector first.",
+    "Developer details moved to the bottom of the menu.",
+    "The collector description now says what it does on any working PC."
   ]
 }
