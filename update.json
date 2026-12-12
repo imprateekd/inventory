@@ -1,10 +1,11 @@
 {
-  "version": "1.71",
-  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.71/Inventory.Setup.exe",
-  "sha256": "4b3f25c6b88521512237deea9f9b3e241bf8979787f09c107ea84c859746bf49",
-  "size": 80560580,
+  "version": "1.72",
+  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.72/Inventory.Setup.exe",
+  "sha256": "00b03c6638e2e9b8f99cb881c4a1f0a7d5642443c5a6670d01b8cd4fdb5d1791",
+  "size": 80582846,
   "notes": [
-    "Menu icons redrawn as proper shapes.",
-    "Developer footer: two columns, no script line."
+    "Menu rebuilt: real app mark for the collector, Android robot on a dark tile.",
+    "Version chip beside the title; record count removed.",
+    "Manage is a segmented bar; downloads are single-line."
   ]
 }
