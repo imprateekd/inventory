@@ -1,11 +1,10 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.5.0/Inventory.Setup.exe",
-  "sha256": "af681ca3d9fa0718988b266c07bb54fc06624568e3d557d3685066d53bb6aaa9",
-  "size": 80572203,
+  "version": "1.70",
+  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.70/Inventory.Setup.exe",
+  "sha256": "9d874e09491f111ee5c87b5546b4ef1ba446379d0407c04fdbbf778891664ddb",
+  "size": 80527464,
   "notes": [
-    "The menu is now glass cards with a device icon on every download.",
-    "Collector carries the RECOMMENDED chip.",
-    "Footer splits the email, version, record count and live state."
+    "One version number for the app and the installer.",
+    "Menu: glass cards, device icons, two-column footer."
   ]
 }
