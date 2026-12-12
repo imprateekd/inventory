@@ -30,7 +30,7 @@
       "file": "MachineInfo.exe",
       "url": "https://github.com/imprateekd/machine-info-app/releases/download/files/MachineInfo.exe",
       "os": "Windows \u00b7 no install",
-      "use": "Run once on a new PC. It reads serial, host, RAM and disk, then fills the form for you.",
+      "use": "Run on any working PC to collect system details automatically in the Inventory app.",
       "btn": "Download the collector"
     }
   ]
