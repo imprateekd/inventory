@@ -6,7 +6,7 @@
       "version": "1.75",
       "size": 80573953,
       "file": "Inventory Setup.exe",
-      "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.75/Inventory.Setup.exe",
+      "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.75/Inventory.Setup.exe",
       "os": "Windows 10 or 11",
       "use": "For any office PC or laptop. Installs with a shortcut and updates itself.",
       "btn": "Download for Windows"
@@ -17,7 +17,7 @@
       "version": "1.2.0",
       "size": 129650,
       "file": "Inventory.apk",
-      "url": "https://github.com/imprateekd/machine-info-app/releases/download/files/Inventory.apk",
+      "url": "https://github.com/imprateekd/Inventory/releases/download/files/Inventory.apk",
       "os": "Android 8 and above",
       "use": "For counting on a phone. Allow installs from your browser when it asks.",
       "btn": "Download for Android"
@@ -28,7 +28,7 @@
       "version": "",
       "size": 297472,
       "file": "MachineInfo.exe",
-      "url": "https://github.com/imprateekd/machine-info-app/releases/download/files/MachineInfo.exe",
+      "url": "https://github.com/imprateekd/Inventory/releases/download/files/MachineInfo.exe",
       "os": "Windows \u00b7 no install",
       "use": "Run on any working PC to collect system details automatically in the Inventory app.",
       "btn": "Download the collector"
