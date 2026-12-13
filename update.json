@@ -1,10 +1,10 @@
 {
-  "version": "1.75",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.75/Inventory.Setup.exe",
-  "sha256": "fb997301a1981e1dd9c940160f15cac605afbd0dd5d6cf4e101ed5a24ebddf0b",
-  "size": 80573953,
+  "version": "1.76",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.76/Inventory.Setup.exe",
+  "sha256": "2aef170d8626f230f7d987e0954a385f57f0bacca71f9e310e22be7913519fdc",
+  "size": 80565594,
   "notes": [
-    "Every icon is now a stroke drawing, matching the app logo.",
-    "The updater finds updates under either repo name."
+    "Updater now reads from imprateekd/Inventory.",
+    "Stroke icons across the menu."
   ]
 }
