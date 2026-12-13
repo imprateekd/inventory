@@ -1,10 +1,10 @@
 {
-  "version": "1.81",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.81/Inventory-Setup-1.81.exe",
-  "sha256": "4e3b768367a87a709b5c5161ca8283be20fab25d169771a03ab48dad79fade8a",
-  "size": 80556627,
+  "version": "1.82",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.82/Inventory-Setup-1.82.exe",
+  "sha256": "119dca6e6cc568e8a77e66a5547ad48138b896bc450047f4a2dcf45134417e1d",
+  "size": 80563198,
   "notes": [
-    "Real Windows, Android, Gmail, WhatsApp and Instagram icons.",
-    "No frames behind the icons; every mark keeps its own colours."
+    "The developer block is now 84px with a gradient ring and a glow.",
+    "Hovering it brightens the glow; contact marks lift on hover."
   ]
 }
