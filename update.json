@@ -1,10 +1,10 @@
 {
-  "version": "1.78",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.78/Inventory.Setup.exe",
-  "sha256": "7d52f0376e93161e1e409dba181c9b5f0650339d3199db8473952a7a8534a11e",
-  "size": 80565194,
+  "version": "1.79",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.79/Inventory.Setup.exe",
+  "sha256": "e617458a83828c823f49d3af672bf0dd3cf24c921264daaec1bde027792ac7c4",
+  "size": 80566294,
   "notes": [
-    "Every link now points at imprateekd/Inventory.",
-    "The Android download is the rebuilt app that opens the new address."
+    "Updates now install properly and restart Inventory by themselves.",
+    "If an update fails, the app tells you instead of offering it again forever."
   ]
 }
