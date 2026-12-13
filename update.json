@@ -1,12 +1,10 @@
 {
-  "version": "1.83",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.83/Inventory-Setup-1.83.exe",
-  "sha256": "90019c83e93cf2a21e1bcb3edd6c3e7d0729a24f4386f44abb3d5ba723a51460",
-  "size": 80575598,
+  "version": "1.84",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.84/Inventory-Setup-1.84.exe",
+  "sha256": "c5388deb2fb19f04096f5689562296bc4115ef180c56817ad48c63440e7c6c45",
+  "size": 80520020,
   "notes": [
-    "Overview now uses a donut with a correct Faulty count.",
-    "Scrap and Stock are real conditions; blanks count as Incomplete.",
-    "Records can be filtered by month and year.",
-    "The Manage passcode is masked."
+    "Scrap and Stock are counted correctly in the overview.",
+    "Condition matching ignores letter case, so SCRAP and Scrap are the same."
   ]
 }
