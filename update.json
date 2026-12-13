@@ -1,10 +1,10 @@
 {
-  "version": "1.79",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.79/Inventory-Setup-1.79.exe",
-  "sha256": "e617458a83828c823f49d3af672bf0dd3cf24c921264daaec1bde027792ac7c4",
-  "size": 80566294,
+  "version": "1.80",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.80/Inventory-Setup-1.80.exe",
+  "sha256": "a848c6fef2e0b72b3b010b94dc794a8cf78a6cf1c3268e9b4ccf802d9d1a2cff",
+  "size": 80569886,
   "notes": [
-    "Updates now install properly and restart Inventory by themselves.",
-    "If an update fails, the app tells you instead of offering it again forever."
+    "The desktop shortcut is now created and repaired by the app itself.",
+    "Updates install fully before restarting."
   ]
 }
