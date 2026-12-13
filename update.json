@@ -1,10 +1,10 @@
 {
-  "version": "1.80",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.80/Inventory-Setup-1.80.exe",
-  "sha256": "a848c6fef2e0b72b3b010b94dc794a8cf78a6cf1c3268e9b4ccf802d9d1a2cff",
-  "size": 80569886,
+  "version": "1.81",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.81/Inventory-Setup-1.81.exe",
+  "sha256": "4e3b768367a87a709b5c5161ca8283be20fab25d169771a03ab48dad79fade8a",
+  "size": 80556627,
   "notes": [
-    "The desktop shortcut is now created and repaired by the app itself.",
-    "Updates install fully before restarting."
+    "Real Windows, Android, Gmail, WhatsApp and Instagram icons.",
+    "No frames behind the icons; every mark keeps its own colours."
   ]
 }

@@ -3,10 +3,10 @@
     {
       "id": "windows",
       "title": "Inventory for Windows",
-      "version": "1.80",
-      "size": 80569886,
+      "version": "1.81",
+      "size": 80556627,
       "file": "Inventory Setup.exe",
-      "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.80/Inventory-Setup-1.80.exe",
+      "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.81/Inventory-Setup-1.81.exe",
       "os": "Windows 10 or 11",
       "use": "For any office PC or laptop. Installs with a shortcut and updates itself.",
       "btn": "Download for Windows"
