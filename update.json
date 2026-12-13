@@ -1,10 +1,9 @@
 {
-  "version": "1.73",
-  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.73/Inventory.Setup.exe",
-  "sha256": "6c5c94a05edcbcaf54396084e9580c1d93d446c790a21f0e77939e40bb6ca8ca",
-  "size": 80558949,
+  "version": "1.74",
+  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.74/Inventory.Setup.exe",
+  "sha256": "82f8db28710a95ff2f260db6f4e7e035e8d5fceb33f0027b706ef28ec076bb0d",
+  "size": 80569977,
   "notes": [
-    "Centred signature footer with contact icons.",
-    "Live dot now reflects the real state: green live, amber offline, grey cached."
+    "The menu now scales up on desktop instead of staying at phone size."
   ]
 }
