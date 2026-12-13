@@ -1,10 +1,10 @@
 {
-  "version": "1.77",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.77/Inventory.Setup.exe",
-  "sha256": "cbeb19cd1da5825a2a9777d64d822522429f088c30b7d32de3642dbc1354a294",
-  "size": 80579978,
+  "version": "1.78",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.78/Inventory.Setup.exe",
+  "sha256": "7d52f0376e93161e1e409dba181c9b5f0650339d3199db8473952a7a8534a11e",
+  "size": 80565194,
   "notes": [
-    "Exact Instagram, WhatsApp and email marks in the developer footer.",
-    "Brand colours softened to sit inside the app palette in both themes."
+    "Every link now points at imprateekd/Inventory.",
+    "The Android download is the rebuilt app that opens the new address."
   ]
 }
