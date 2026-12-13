@@ -14,8 +14,8 @@
     {
       "id": "android",
       "title": "Inventory for Android",
-      "version": "1.2.0",
-      "size": 129650,
+      "version": "1.2.1",
+      "size": 129652,
       "file": "Inventory.apk",
       "url": "https://github.com/imprateekd/Inventory/releases/download/files/Inventory.apk",
       "os": "Android 8 and above",
