@@ -1,9 +1,10 @@
 {
-  "version": "1.74",
-  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.74/Inventory.Setup.exe",
-  "sha256": "82f8db28710a95ff2f260db6f4e7e035e8d5fceb33f0027b706ef28ec076bb0d",
-  "size": 80569977,
+  "version": "1.75",
+  "url": "https://github.com/imprateekd/machine-info-app/releases/download/app-v1.75/Inventory.Setup.exe",
+  "sha256": "fb997301a1981e1dd9c940160f15cac605afbd0dd5d6cf4e101ed5a24ebddf0b",
+  "size": 80573953,
   "notes": [
-    "The menu now scales up on desktop instead of staying at phone size."
+    "Every icon is now a stroke drawing, matching the app logo.",
+    "The updater finds updates under either repo name."
   ]
 }
