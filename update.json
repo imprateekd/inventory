@@ -1,9 +1,10 @@
 {
-  "version": "1.85",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.85/Inventory-Setup-1.85.exe",
-  "sha256": "0d1bc1d4bf28b7942233aa70449ee6617ecdf7c35f1d8581de91150071cf980a",
-  "size": 80577063,
+  "version": "1.86",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.86/Inventory-Setup-1.86.exe",
+  "sha256": "ef08542bb1f3c556eef8f739b9690d746ce49432f4613e240df05b5c4e4cf3ca",
+  "size": 80583386,
   "notes": [
-    "The menu fits on desktop: Manage is no longer clipped and the gap above the developer block is gone."
+    "One scrollbar: the page no longer scrolls behind the app.",
+    "The menu fits the window exactly on desktop."
   ]
 }
