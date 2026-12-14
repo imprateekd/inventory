@@ -1,10 +1,10 @@
 {
-  "version": "1.86",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.86/Inventory-Setup-1.86.exe",
-  "sha256": "ef08542bb1f3c556eef8f739b9690d746ce49432f4613e240df05b5c4e4cf3ca",
-  "size": 80583386,
+  "version": "1.87",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.87/Inventory-Setup-1.87.exe",
+  "sha256": "cba3e0cb8452bd9b4868a3c36145e9e4def3bf0c11043583fcc5a22fc3f7ce4a",
+  "size": 80577186,
   "notes": [
-    "One scrollbar: the page no longer scrolls behind the app.",
-    "The menu fits the window exactly on desktop."
+    "Editing a record no longer reports a false failure.",
+    "The form's last field is no longer hidden behind the buttons."
   ]
 }
