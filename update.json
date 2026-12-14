@@ -1,10 +1,9 @@
 {
-  "version": "1.84",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.84/Inventory-Setup-1.84.exe",
-  "sha256": "c5388deb2fb19f04096f5689562296bc4115ef180c56817ad48c63440e7c6c45",
-  "size": 80520020,
+  "version": "1.85",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.85/Inventory-Setup-1.85.exe",
+  "sha256": "0d1bc1d4bf28b7942233aa70449ee6617ecdf7c35f1d8581de91150071cf980a",
+  "size": 80577063,
   "notes": [
-    "Scrap and Stock are counted correctly in the overview.",
-    "Condition matching ignores letter case, so SCRAP and Scrap are the same."
+    "The menu fits on desktop: Manage is no longer clipped and the gap above the developer block is gone."
   ]
 }
