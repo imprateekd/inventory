@@ -1,10 +1,12 @@
 {
-  "version": "1.91",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.91/Inventory-Setup-1.91.exe",
-  "sha256": "5b4b76288d06f32480c2ec3d592945a0fa035e9a43b336fc17f2709aeaaa96d7",
-  "size": 80582272,
+  "version": "1.92",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.92/Inventory-Setup-1.92.exe",
+  "sha256": "993556409ffa95514003d2fb2eb8614d883b076f8d0e56ee932399301949e6ab",
+  "size": 80585657,
   "notes": [
-    "Downtime rows load again.",
-    "Phone back stays inside the app."
+    "Dates now show the year.",
+    "Tap an entry to edit or delete it.",
+    "Long-press to select several, with Select all.",
+    "Logging a day already recorded asks first."
   ]
 }
