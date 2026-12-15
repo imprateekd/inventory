@@ -1,11 +1,10 @@
 {
-  "version": "1.89",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.89/Inventory-Setup-1.89.exe",
-  "sha256": "9e169f47290a169e387245c78ff0057096c0061d9a6dbe6b2792974bb75dd09a",
-  "size": 80576421,
+  "version": "1.90",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.90/Inventory-Setup-1.90.exe",
+  "sha256": "417cbbc2fee95bcde6d6a6c2ab417ab297de7761acedaaed8b7b7285a19e4ac0",
+  "size": 80571811,
   "notes": [
-    "Downtime entry happens inside the app.",
-    "Yes/No flow with date picker.",
-    "No Google Form redirect."
+    "Back button on Downtime entry screens.",
+    "Phone back gesture now closes one screen at a time."
   ]
 }
