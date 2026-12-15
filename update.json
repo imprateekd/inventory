@@ -1,10 +1,11 @@
 {
-  "version": "1.88",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.88/Inventory-Setup-1.88.exe",
-  "sha256": "d5e05cdf5fcd9d0f9469ddc2412177a8d020eb59065b77dc087041a04b1a46e3",
-  "size": 80574822,
+  "version": "1.89",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.89/Inventory-Setup-1.89.exe",
+  "sha256": "9e169f47290a169e387245c78ff0057096c0061d9a6dbe6b2792974bb75dd09a",
+  "size": 80576421,
   "notes": [
-    "New Downtime tab in the bottom bar.",
-    "Day-wise log with weekday and date, quiet days vs incidents."
+    "Downtime entry happens inside the app.",
+    "Yes/No flow with date picker.",
+    "No Google Form redirect."
   ]
 }
