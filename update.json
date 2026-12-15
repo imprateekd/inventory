@@ -1,12 +1,10 @@
 {
-  "version": "1.92",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.92/Inventory-Setup-1.92.exe",
-  "sha256": "993556409ffa95514003d2fb2eb8614d883b076f8d0e56ee932399301949e6ab",
-  "size": 80585657,
+  "version": "1.93",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.93/Inventory-Setup-1.93.exe",
+  "sha256": "c304235190cf108442bf82e9bf9f2c5bfa8ee5d500f881b4fe7383e38ff3ddd4",
+  "size": 80557239,
   "notes": [
-    "Dates now show the year.",
-    "Tap an entry to edit or delete it.",
-    "Long-press to select several, with Select all.",
-    "Logging a day already recorded asks first."
+    "Bulk delete removes every selected row.",
+    "The list updates instantly instead of waiting on the sheet."
   ]
 }
