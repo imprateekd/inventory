@@ -1,10 +1,10 @@
 {
-  "version": "1.87",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.87/Inventory-Setup-1.87.exe",
-  "sha256": "cba3e0cb8452bd9b4868a3c36145e9e4def3bf0c11043583fcc5a22fc3f7ce4a",
-  "size": 80577186,
+  "version": "1.88",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.88/Inventory-Setup-1.88.exe",
+  "sha256": "d5e05cdf5fcd9d0f9469ddc2412177a8d020eb59065b77dc087041a04b1a46e3",
+  "size": 80574822,
   "notes": [
-    "Editing a record no longer reports a false failure.",
-    "The form's last field is no longer hidden behind the buttons."
+    "New Downtime tab in the bottom bar.",
+    "Day-wise log with weekday and date, quiet days vs incidents."
   ]
 }
