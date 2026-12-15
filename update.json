@@ -1,10 +1,9 @@
 {
-  "version": "1.93",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.93/Inventory-Setup-1.93.exe",
-  "sha256": "c304235190cf108442bf82e9bf9f2c5bfa8ee5d500f881b4fe7383e38ff3ddd4",
-  "size": 80557239,
+  "version": "1.94",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.94/Inventory-Setup-1.94.exe",
+  "sha256": "fd748e1f3ae44fde6c7312fe9b8a99956b047ab7bda82f2acead89ab9bb83811",
+  "size": 80585764,
   "notes": [
-    "Bulk delete removes every selected row.",
-    "The list updates instantly instead of waiting on the sheet."
+    "Duplicate-day prompt now offers Delete as well as Edit."
   ]
 }
