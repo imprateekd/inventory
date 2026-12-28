@@ -1,10 +1,9 @@
 {
-  "version": "2.05",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.05/Inventory-Setup-2.05.exe",
-  "sha256": "1952d511cafbcda94386a1ad65617943aa663bd3f3a5949dc166f42640a5cc90",
-  "size": 80573090,
+  "version": "2.06",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.06/Inventory-Setup-2.06.exe",
+  "sha256": "41f85ccb3414f11695c3b6ece0e245af427c0e90a465afa878bd7985a4e7d6ec",
+  "size": 80576209,
   "notes": [
-    "System counter updates live: numbers repaint in place, no flicker.",
-    "Counter changes from other devices show within a few seconds."
+    "Counter taps coalesce into one request - fast tapping no longer loses counts or jumps back."
   ]
 }
