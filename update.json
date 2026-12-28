@@ -1,10 +1,9 @@
 {
-  "version": "1.96",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.96/Inventory-Setup-1.96.exe",
-  "sha256": "1386fa2d1ae7b6e9ac20a3c66d4d792dc7e7d38205b26ba1c274c047107d5806",
-  "size": 80584986,
+  "version": "1.97",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.97/Inventory-Setup-1.97.exe",
+  "sha256": "753422fcbd37d1ef1bc2b9e26fddfbecb2430d94ac594259512d4e8e625017fb",
+  "size": 80582574,
   "notes": [
-    "Headphone counter saves on every tap.",
-    "No Save button - updates live like the System counter."
+    "Headphone counter: fast taps are coalesced, so the count no longer reverts."
   ]
 }
