@@ -1,9 +1,10 @@
 {
-  "version": "1.99",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.99/Inventory-Setup-1.99.exe",
-  "sha256": "2fb4e0e0c394a0656d38c6b7d14c964d34bed6fed43b307506c1b30070fce242",
-  "size": 80582166,
+  "version": "2.00",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.00/Inventory-Setup-2.00.exe",
+  "sha256": "fa6c5ccb8c2acc27171188dde437ab08f67e3ad66c7265d3ebc9af8fe1464746",
+  "size": 80559826,
   "notes": [
-    "Counts refresh on every device while a counting screen is open."
+    "Headphone counting uses +1/-1 deltas, so two people counting at once add up.",
+    "Counts refresh every 2 seconds on every open device."
   ]
 }
