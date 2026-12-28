@@ -1,10 +1,9 @@
 {
-  "version": "2.00",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.00/Inventory-Setup-2.00.exe",
-  "sha256": "fa6c5ccb8c2acc27171188dde437ab08f67e3ad66c7265d3ebc9af8fe1464746",
-  "size": 80559826,
+  "version": "2.01",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.01/Inventory-Setup-2.01.exe",
+  "sha256": "d9243cd63af234b72a39f266c0c08b4820e6d2d84e7c7eec66685546aafaddb7",
+  "size": 80564933,
   "notes": [
-    "Headphone counting uses +1/-1 deltas, so two people counting at once add up.",
-    "Counts refresh every 2 seconds on every open device."
+    "Headphone counter now has four rows: Working, Non-Working, Damaged, Repairable."
   ]
 }
