@@ -1,9 +1,10 @@
 {
-  "version": "1.97",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.97/Inventory-Setup-1.97.exe",
-  "sha256": "753422fcbd37d1ef1bc2b9e26fddfbecb2430d94ac594259512d4e8e625017fb",
-  "size": 80582574,
+  "version": "1.98",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v1.98/Inventory-Setup-1.98.exe",
+  "sha256": "0c3e0183c6dd9a31807d034f92e5dc7e0000ffc3a281b6e47d60450524906937",
+  "size": 80608032,
   "notes": [
-    "Headphone counter: fast taps are coalesced, so the count no longer reverts."
+    "Headphone count no longer drops back after a tap.",
+    "The sheet read can be stale for a few seconds - the app now keeps your count until it catches up."
   ]
 }
