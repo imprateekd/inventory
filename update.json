@@ -1,9 +1,10 @@
 {
-  "version": "2.04",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.04/Inventory-Setup-2.04.exe",
-  "sha256": "a0b0a95265ee9064be87759e7761b07021839e196080426d0de3901b24a2cd0c",
-  "size": 80587234,
+  "version": "2.05",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.05/Inventory-Setup-2.05.exe",
+  "sha256": "1952d511cafbcda94386a1ad65617943aa663bd3f3a5949dc166f42640a5cc90",
+  "size": 80573090,
   "notes": [
-    "Headphone count stays put after a tap - no up-down-up."
+    "System counter updates live: numbers repaint in place, no flicker.",
+    "Counter changes from other devices show within a few seconds."
   ]
 }
