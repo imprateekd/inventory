@@ -1,10 +1,9 @@
 {
-  "version": "2.03",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.03/Inventory-Setup-2.03.exe",
-  "sha256": "612949f7c6b86136c374968d22fa612636c99714481331a6f35c2e4ccc2a6349",
-  "size": 80586499,
+  "version": "2.04",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.04/Inventory-Setup-2.04.exe",
+  "sha256": "a0b0a95265ee9064be87759e7761b07021839e196080426d0de3901b24a2cd0c",
+  "size": 80587234,
   "notes": [
-    "Headphone screen no longer flickers while it refreshes.",
-    "Numbers update in place; updates follow sooner."
+    "Headphone count stays put after a tap - no up-down-up."
   ]
 }
