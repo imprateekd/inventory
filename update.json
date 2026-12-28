@@ -1,9 +1,9 @@
 {
-  "version": "2.01",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.01/Inventory-Setup-2.01.exe",
-  "sha256": "d9243cd63af234b72a39f266c0c08b4820e6d2d84e7c7eec66685546aafaddb7",
-  "size": 80564933,
+  "version": "2.02",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.02/Inventory-Setup-2.02.exe",
+  "sha256": "a7e0863582d1452abf747594e2fa4de8aa9a424462a9b9443e1560f420c80c71",
+  "size": 80573331,
   "notes": [
-    "Headphone counter now has four rows: Working, Non-Working, Damaged, Repairable."
+    "Headphone counter order: Working, Non-Working, Repairable, Damaged."
   ]
 }
