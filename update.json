@@ -1,9 +1,9 @@
 {
-  "version": "2.06",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.06/Inventory-Setup-2.06.exe",
-  "sha256": "41f85ccb3414f11695c3b6ece0e245af427c0e90a465afa878bd7985a4e7d6ec",
-  "size": 80576209,
+  "version": "2.07",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.07/Inventory-Setup-2.07.exe",
+  "sha256": "f185ee357491c35564cd3f6ee49bc4205383d99c8ab207710c21b433126f364d",
+  "size": 80578157,
   "notes": [
-    "Counter taps coalesce into one request - fast tapping no longer loses counts or jumps back."
+    "Counter falls back to single-tap actions when the deployed script is older than v57."
   ]
 }
