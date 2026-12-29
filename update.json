@@ -1,9 +1,10 @@
 {
-  "version": "2.07",
-  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.07/Inventory-Setup-2.07.exe",
-  "sha256": "f185ee357491c35564cd3f6ee49bc4205383d99c8ab207710c21b433126f364d",
-  "size": 80578157,
+  "version": "2.08",
+  "url": "https://github.com/imprateekd/Inventory/releases/download/app-v2.08/Inventory-Setup-2.08.exe",
+  "sha256": "97d02f674aef665a78ce936a8eee0847466917b65e3ef4c30e788c57a3a091b9",
+  "size": 80528333,
   "notes": [
-    "Counter falls back to single-tap actions when the deployed script is older than v57."
+    "Headphone tab opens on a month list; tap a month to count into it.",
+    "Count tab uses the PC icon."
   ]
 }
